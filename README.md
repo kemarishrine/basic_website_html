@@ -18,4 +18,4 @@ To view this project locally, you don't need any special server software or depe
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/xyz-bookstore.git](https://github.com/your-username/xyz-bookstore.git)
+   git clone [https://github.com/kemarishrine/xyz-bookstore.git](https://github.com/your-username/xyz-bookstore.git)
